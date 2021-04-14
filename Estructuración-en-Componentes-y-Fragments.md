@@ -12,5 +12,5 @@ No ya que en este aplicación no es necesario acceder a ningún tipo de informac
 ## Broadcast Receivers
 
 ## Fragments
-En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment para mostrar la lista de las rutas, a su vez cada uno de los items de la lista será un fragment.
-En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment.
+En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment para mostrar la lista de las rutas, a su vez cada uno de los items de la lista será un fragment.  
+En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment.  
