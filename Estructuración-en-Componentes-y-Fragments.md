@@ -12,11 +12,13 @@
 * **Mis amigos**: Listado de personas que el usuario tiene añadidas como "amigos", de los cuales entendemos que le interesan sus rutas o comparar sus resultados. 
 * **Mis rutas**: Listado de rutas similar al del inicio, pero esta vez solo incluirá las que han sido creadas por el usuario, tanto las que son exclusivas para él (privadas) como las públicas.
 ## Services
+Un posible servicio serían las operaciones que se llevarían acabo durante la actividad de Seguimiento de Ruta, como puede ser la recolección de estadísticas o seguimiento mediante GPS.
 
 ## Content Providers
 No, ya que en este aplicación no es necesario acceder a ningún tipo de información estructurada. 
 
 ## Broadcast Receivers
+Un posible Broadcast Receiver sería el utilizado durante la actividad de Seguimiento de Ruta, en el que se recibiría el mensaje por parte del SO de que se ha perdido la señal de GPS, y notificárselo al usuario.
 
 ## Fragments
 En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment para mostrar la lista de las rutas, a su vez cada uno de los items de la lista será un fragment.  
