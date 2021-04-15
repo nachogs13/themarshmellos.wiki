@@ -1,14 +1,14 @@
 ## Activities
-* **Login**: facilita el registro/login del usuario.  
-* **Registro**: permite a los usuarios inscribirse en la aplicación.
-* **Inicio**: listado rutas en función de nuestro nivel/ránking/preferencias. 
-* **Filtros**: permite a los usuarios obtener un listado de rutas en función de los criterios que se indiquen.  
-* **Perfil**: facilita a los usuarios la visualización de sus datos personales.
-* **Estadísticas**: muestra las estadísticas tras terminar una ruta o actividad. Al pulsar el botón de finalizar se puede llamar al activity del Ranking o al del Inicio.
-* **Ranking**: muestra un listado con los distintos rankings que haya, y se pueden seleccionar para ver la posición del usuario en ese ranking concreto. Es activity se llamaría desde el menú lateral.
+* **Login**: Facilita el registro/login del usuario.  
+* **Registro**: Permite a los usuarios inscribirse en la aplicación.
+* **Inicio**: Listado rutas que sale tras hacer login en nuestra app, en función de nuestro nivel/ránking/preferencias. 
+* **Filtros**: Permite a los usuarios obtener un listado de rutas en función de los criterios que se indiquen.  
+* **Perfil**: Facilita a los usuarios la visualización de sus datos personales.
+* **Estadísticas**: Muestra las estadísticas tras terminar una ruta o actividad. Al pulsar el botón de finalizar se puede llamar al activity del Ranking o al del Inicio.
+* **Ranking**: Muestra un listado con los distintos rankings que haya, y se pueden seleccionar para ver la posición del usuario en ese ranking concreto. Es activity se llamaría desde el menú lateral.
 * **Ruta**: este activity se debe iniciar al seleccionar una ruta desde el activity de Mis Rutas. Su tarea es la de mostrar información relevante sobre la ruta, así también como el mapa y también un listado de últimas usuarios/amigos que la realizaron. Si se selecciona un usuario se debería llamar al activity que muestra el perfil del usuario. Si se pulsa en "Empezar Ruta" se debería llamar a la activity que muestra la ruta en un mapa. Puede ser interesante implementar los métodos onSaveInstanceState() y onRestoreInstanceState() para recuperar el estado en caso de que el activity sea destruído por el sistema.
-* **Iniciar Ruta**: permite al usuario visualizar un mapa con el trayecto a seguir. Además es la activity en la cual el usuario puede iniciar el recorrido pulsando el botón correspondiente. Se accede a ella mediante el botón "Empezar Ruta" de la activity Ruta.
-* **Seguimiento**: esta activity sería la principal funcionalidad de la aplicación ya que nos muestra en un mapa el recorrido a seguir además de mostrar el tiempo empleado y la distancia recorrida. Se llama mediante el botón "Iniciar Ruta" de la activity Iniciar Ruta. Tiene la opción de finalizar el recorrido pulsando el botón "Finalizar Ruta", que abrirá un popup que dará la opción al usuario de guardar la ruta realizada e incluso añadir una foto. Al cerrar dicho popup, se nos trasladaría a la pantalla Estadísticas como resumen de nuestro recorrido.
+* **Iniciar Ruta**: Permite al usuario visualizar un mapa con el trayecto a seguir. Además es la activity en la cual el usuario puede iniciar el recorrido pulsando el botón correspondiente. Se accede a ella mediante el botón "Empezar Ruta" de la activity Ruta.
+* **Seguimiento**: Esta activity sería la principal funcionalidad de la aplicación ya que nos muestra en un mapa el recorrido a seguir además de mostrar el tiempo empleado y la distancia recorrida. Se llama mediante el botón "Iniciar Ruta" de la activity Iniciar Ruta. Tiene la opción de finalizar el recorrido pulsando el botón "Finalizar Ruta", que abrirá un popup que dará la opción al usuario de guardar la ruta realizada e incluso añadir una foto. Al cerrar dicho popup, se nos trasladaría a la pantalla Estadísticas como resumen de nuestro recorrido.
 * **Mis amigos**: Listado de personas que el usuario tiene añadidas como "amigos", de los cuales entendemos que le interesan sus rutas o comparar sus resultados. 
 * **Mis rutas**: Listado de rutas similar al del inicio, pero esta vez solo incluirá las que han sido creadas por el usuario, tanto las que son exclusivas para él (privadas) como las públicas.
 ## Services
