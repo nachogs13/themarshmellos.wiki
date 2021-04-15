@@ -1,6 +1,6 @@
 ## Activities
 * **Login**: facilita el registro/login del usuario.  
-* **Registro**: permite a los usuarios inscribirse en la aplicación.  
+* **Registro**: permite a los usuarios inscribirse en la aplicación. 
 * **Filtros**: permite a los usuarios obtener un listado de rutas en función de los criterios que se indiquen.  
 * **Perfil**: facilita a los usuarios la visualización de sus datos personales.
 * **Estadísticas**: muestra las estadísticas tras terminar una ruta o actividad. Al pulsar el botón de finalizar se puede llamar al activity del Ranking o al del Inicio.
