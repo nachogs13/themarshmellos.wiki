@@ -5,7 +5,9 @@
 * **Perfil**: facilita a los usuarios la visualización de sus datos personales.
 * **Estadísticas**: muestra las estadísticas tras terminar una ruta o actividad. Al pulsar el botón de finalizar se puede llamar al activity del Ranking o al del Inicio.
 * **Ranking**: muestra un listado con los distintos rankings que haya, y se pueden seleccionar para ver la posición del usuario en ese ranking concreto. Es activity se llamaría desde el menú lateral.
-* **Ruta**: este activity se debe iniciar al seleccionar una ruta desde el activity de Mis Rutas. Su tarea es la de mostrar información relevante sobre la ruta, así también como el mapa y también un listado de últimas usuarios/amigos que la realizaron. Si se selecciona un usuario se debería llamar al activity que muestra el perfil del usuario. Si se pulsa en "Empezar Ruta" se debería llamar al activity que hace el seguimiento. Puede ser interesante implementar los métodos onSaveInstanceState() y onRestoreInstanceState() para recuperar el estado en caso de que el activity sea destruído por el sistema.
+* **Ruta**: este activity se debe iniciar al seleccionar una ruta desde el activity de Mis Rutas. Su tarea es la de mostrar información relevante sobre la ruta, así también como el mapa y también un listado de últimas usuarios/amigos que la realizaron. Si se selecciona un usuario se debería llamar al activity que muestra el perfil del usuario. Si se pulsa en "Empezar Ruta" se debería llamar a la activity que muestra la ruta en un mapa. Puede ser interesante implementar los métodos onSaveInstanceState() y onRestoreInstanceState() para recuperar el estado en caso de que el activity sea destruído por el sistema.
+* **Iniciar Ruta**: permite al usuario visualizar un mapa con el trayecto a seguir. Además es la activity en la cual el usuario puede iniciar el recorrido pulsando el botón correspondiente. Se accede a ella mediante el botón "Empezar Ruta" de la activity Ruta.
+* **Seguimiento**: esta activity sería la principal funcionalidad de la aplicación ya que nos muestra en un mapa el recorrido a seguir además de mostrar el tiempo empleado y la distancia recorrida. Se llama mediante el botón "Iniciar Ruta" de la activity Iniciar Ruta. Tiene la opción de finalizar el recorrido pulsando el botón "Finalizar Ruta", que abrirá un popup que dará la opción al usuario de guardar la ruta realizada e incluso añadir una foto. Al cerrar dicho popup, se nos trasladaría a la pantalla Estadísticas como resumen de nuestro recorrido.
 ## Services
 
 ## Content Providers
@@ -18,4 +20,6 @@ En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment p
 En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment.  
 En la pantalla de Estadisticas, se puede considerar que va a haber dos fragments. El primero sería el que contiene el mapa de la ruta realizada, y el segundo sería el fragment con la lista de las estadísticas.  
 En la pantalla de Ranking, la lista puede ser un fragment, donde cada uno de los items también puede ser un fragment.  
-En la pantalla de Ruta concreta, podría haber un fragment para el mapa y otro para el listado de últimos usuarios/amigos.  
+En la pantalla de Ruta concreta, podría haber un fragment para el mapa y otro para el listado de últimos usuarios/amigos.
+En las pantallas de Iniciar Ruta y Seguimiento, podría usarse un fragment para mostrar el mapa de la ruta.
+En la pantalla de Seguimiento podríamos utilizar un fragment para mostrar el popup que nos da la opción de guardar la ruta.
