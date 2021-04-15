@@ -9,13 +9,13 @@
 ## Services
 
 ## Content Providers
-No ya que en este aplicación no es necesario acceder a ningún tipo de información estructurada. 
+No, ya que en este aplicación no es necesario acceder a ningún tipo de información estructurada. 
 
 ## Broadcast Receivers
 
 ## Fragments
 En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment para mostrar la lista de las rutas, a su vez cada uno de los items de la lista será un fragment.  
 En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment.  
-En la pantalla de Estadisticas, se puede considerar que va a haber dos fragments. El primero sería el que contiene el mapa de la ruta realizada, y el segundo sería el fragment con la lista de las estadísticas.
-En la pantalla de Ranking, la lista puede ser un fragment, donde cada uno de los items también puede ser un fragment.
-En la pantalla de Ruta concreta, podría haber un fragment para el mapa y otro para el listado de últimos usuarios/amigos.
+En la pantalla de Estadisticas, se puede considerar que va a haber dos fragments. El primero sería el que contiene el mapa de la ruta realizada, y el segundo sería el fragment con la lista de las estadísticas.  
+En la pantalla de Ranking, la lista puede ser un fragment, donde cada uno de los items también puede ser un fragment.  
+En la pantalla de Ruta concreta, podría haber un fragment para el mapa y otro para el listado de últimos usuarios/amigos.  
