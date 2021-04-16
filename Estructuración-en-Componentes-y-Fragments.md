@@ -25,6 +25,6 @@ En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment p
 En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment.  
 En la pantalla de Estadisticas, se puede considerar que va a haber dos fragments. El primero sería el que contiene el mapa de la ruta realizada, y el segundo sería el fragment con la lista de las estadísticas.  
 En la pantalla de Ranking, la lista puede ser un fragment, donde cada uno de los items también puede ser un fragment.  
-En la pantalla de Ruta concreta, podría haber un fragment para el mapa y otro para el listado de últimos usuarios/amigos.
-En las pantallas de Iniciar Ruta y Seguimiento, podría usarse un fragment para mostrar el mapa de la ruta.
+En la pantalla de Ruta concreta, podría haber un fragment para el mapa y otro para el listado de últimos usuarios/amigos.  
+En las pantallas de Iniciar Ruta y Seguimiento, podría usarse un fragment para mostrar el mapa de la ruta.  
 En la pantalla de Seguimiento podríamos utilizar un fragment para mostrar el popup que nos da la opción de guardar la ruta.
