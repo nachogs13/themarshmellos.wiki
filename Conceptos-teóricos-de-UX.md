@@ -9,3 +9,12 @@
 * Uso de tarjetas, como por ejemplo para el listado del Ranking. Además, se aplica la elevación en las tarjetas (propiedad Z) 
  (https://developer.android.com/guide/topics/ui/layout/cardview )
 * Usar animaciones para cuando se muestre la información de una ruta o el perfil de un usuario (como se muestra en el ejemplo de https://developer.android.com/guide/topics/ui/look-and-feel )
+
+# Procesos que pueden suponer lag
+* Autenticación, tanto contra nuesto backend como utilizando la autenticación de Google
+* Al iniciar la ruta, puede que el mapa no se vea completamente bien si la conexión a intertet tiene dificultades, o mismo puede que llegue a no mostrarse el mapa.
+* Cualquiera acción que pueda necesitar comunicarse con el backend puede que tenga lag en función de la conexión: ver listado rutas, ver perfil de amigo, ver ranking, guardar ruta...
+
+# Adaptaciones para el Target de la app
+Se puede enfatizar la posición que ocupas en el ranking mostrándolo en la toolbar o en algún otro lugar que sea bastante visible.
+Tambien se puede valor tener un tema específico para cada nivel del ranking. Por ejemplo, que si eres nivel oro la app tenga un tema distinto que con el nivel diamante.
