@@ -17,4 +17,5 @@
 
 # Adaptaciones para el Target de la app
 Se puede enfatizar la posición que ocupas en el ranking mostrándolo en la toolbar o en algún otro lugar que sea bastante visible.
-Tambien se puede valor tener un tema específico para cada nivel del ranking. Por ejemplo, que si eres nivel oro la app tenga un tema distinto que con el nivel diamante.
+
+Tambien se puede valorar tener un tema específico para cada nivel del ranking. Por ejemplo, que si eres nivel oro la app tenga un tema distinto que con el nivel diamante.
