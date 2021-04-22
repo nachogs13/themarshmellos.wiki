@@ -1,4 +1,4 @@
-# Aplicación de Material Desing
+# Aplicación de Material Design
 * Modificar los colores en el archivo res/values/colors.xml
 * Mirar de cambiar el color de fondo de la actividad
 * Mirar de utilizar los atributos windowBackground para cambiar el fondo de la ventana y el windowEnterTransition para definir la animación de transición de comienzo de una actividad(https://developer.android.com/training/transitions/start-activity )
