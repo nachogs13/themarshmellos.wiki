@@ -6,7 +6,7 @@ En nuestro grupo vamos a desarrollar la aplicación FasterWho. El equipo de desa
   * Realidad Aumentada
   * Menú de usuario
   * Recomendaciones iniciales al registrarse
-  Christian Manuel Varela Álvarez (CTO)
+* Christian Manuel Varela Álvarez (CTO)
   * QR y otras posibles integraciones
   * Geolocalización
 Integración con redes sociales
