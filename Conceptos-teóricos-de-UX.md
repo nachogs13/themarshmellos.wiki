@@ -1,7 +1,7 @@
 # Aplicación de Material Design
 * Modificar los colores en el archivo res/values/colors.xml
-* Mirar de cambiar el color de fondo de la actividad
-* Mirar de utilizar los atributos windowBackground para cambiar el fondo de la ventana y el windowEnterTransition para definir la animación de transición de comienzo de una actividad(https://developer.android.com/training/transitions/start-activity )
+* Cambiar el color de fondo de la actividad
+* Utilizar los atributos windowBackground para cambiar el fondo de la ventana y el windowEnterTransition para definir la animación de transición de comienzo de una actividad(https://developer.android.com/training/transitions/start-activity )
 * Uso de un botón de acción flotante (BAF) para activar la acción principal en la UI de la APP, en este caso iniciar una nueva ruta. (https://developer.android.com/guide/topics/ui/floating-action-button )
 * Usar la barra de Apps para mostrar el nombre de la aplicación o la ubicación del usuario en ella (mis amigos, rutas, ranking…), y también para poder desplegar el menú. (https://developer.android.com/training/appbar )
 * Mostrar y ocultar correctamente la navegación del menú lateral (https://developer.android.com/guide/navigation/navigation-ui#add_a_navigation_drawer )
