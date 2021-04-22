@@ -9,7 +9,7 @@ En nuestro grupo vamos a desarrollar la aplicación FasterWho. El equipo de desa
 * Christian Manuel Varela Álvarez (CTO)
   * QR y otras posibles integraciones
   * Geolocalización
-Integración con redes sociales
+  * Integración con redes sociales
 * Miriam Breijo Fachal (COO)
   * Estadísticas finales y posición ranking
   * Estadísticas y recorrido hecho en live
