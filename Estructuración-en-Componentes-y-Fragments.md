@@ -22,9 +22,15 @@ Un posible Broadcast Receiver sería el utilizado durante la actividad de Seguim
 
 ## Fragments
 En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment para mostrar la lista de las rutas, a su vez cada uno de los items de la lista será un fragment.  
-En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment.  
+
+En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment. 
+ 
 En la pantalla de Estadisticas, se usa la clase SupportMapFragment, para tener en un fragment el mapa de la ruta realizada, y se implementa un segundo fragment para los item,s de la lista de estadísticas. **(Actualizado 28-04-2021)**
+
 En la pantalla de Ranking, la lista puede ser un fragment, donde cada uno de los items también puede ser un fragment.  
+
 En la pantalla de Ruta concreta, se usa la clase SupportMapFragment para tener en un fragment el mapa sobre la ruta, y se implementa un segundo fragment para los items de la lista de últimos usuarios que realizaron la ruta. Sobre este último fragment, habría que valorar si puede ser el mismo fragment que se usa para la lista de Mis Amigos. **(Actualizado 28-04-2021)**
+
 En las pantallas de Iniciar Ruta y Seguimiento, podría usarse un fragment para mostrar el mapa de la ruta.  
+
 En la pantalla de Seguimiento podríamos utilizar un fragment para mostrar el popup que nos da la opción de guardar la ruta.
