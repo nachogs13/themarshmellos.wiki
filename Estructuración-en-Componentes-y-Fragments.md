@@ -31,8 +31,8 @@ En la pantalla de Ranking, la lista puede ser un fragment, donde cada uno de los
 
 En la pantalla de Ruta concreta, se usa la clase SupportMapFragment para tener en un fragment el mapa sobre la ruta, y se implementa un segundo fragment para los items de la lista de últimos usuarios que realizaron la ruta. Sobre este último fragment, habría que valorar si puede ser el mismo fragment que se usa para la lista de Mis Amigos. **(Actualizado 28-04-2021)**
 
-En las pantallas de Iniciar Ruta y Seguimiento, podría usarse un fragment para mostrar el mapa de la ruta.  
+En las pantallas de Iniciar Ruta y Seguimiento, se usa un fragment para mostrar el mapa de la ruta. **(Actualizado 28-04-2021)** 
 
-En la pantalla de Seguimiento podríamos utilizar un fragment para mostrar el popup que nos da la opción de guardar la ruta.  
+En la pantalla de Seguimiento usamos un DialogFragment para mostrar el popup que nos da la opción de guardar una imagen de la ruta. **(Actualizado 28-04-2021)** 
 
 Se utiliza en fragment para mostrar un diálogo con la información correspondiente a los distintos niveles de dificultad, en la actividad de Filtros. **(Actualizado 28-04-2021)** 
