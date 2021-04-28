@@ -21,9 +21,9 @@ No, ya que en este aplicación no es necesario acceder a ningún tipo de informa
 Un posible Broadcast Receiver sería el utilizado durante la actividad de Seguimiento de Ruta, en el que se recibiría el mensaje por parte del SO de que se ha perdido la señal de GPS, y notificárselo al usuario.
 
 ## Fragments
-En las pantallas de Inicio y Mis rutas se considera que va a haber un fragment para mostrar la lista de las rutas, a su vez cada uno de los items de la lista será un fragment.  
+En la pantallada de Inicio se había creado un fragment para los items de las rutas, y para la pantalla Mis rutas se había hecho lo mismo. Valorar si se podría reutilizar el mismo fragment para ambos casos. **(Actualizado 28-04-2021)** 
 
-En la pantalla de mis amigos, la lista de amigos y cada item de la lista se considera que serán un fragment. 
+En la pantalla de mis amigos, se había creado anteriormente un fragment para los items de la lista de los amigos. **(Actualizado 28-04-2021)** 
  
 En la pantalla de Estadisticas, se usa la clase SupportMapFragment, para tener en un fragment el mapa de la ruta realizada, y se implementa un segundo fragment para los item,s de la lista de estadísticas. **(Actualizado 28-04-2021)**
 
