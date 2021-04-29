@@ -33,6 +33,6 @@ En la pantalla de Ruta concreta, se usa la clase SupportMapFragment para tener e
 
 En las pantallas de Iniciar Ruta y Seguimiento, se usa un fragment para mostrar el mapa de la ruta. **(Actualizado 28-04-2021)** 
 
-En la pantalla de Seguimiento usamos un DialogFragment para mostrar el popup que nos da la opción de guardar una imagen de la ruta. **(Actualizado 28-04-2021)** 
+En la pantalla de Seguimiento usamos un DialogFragment para mostrar el popup que nos da la opción de guardar una imagen de la ruta en vez de llamar a una nueva activity que contenía el popup como anteriormente. **(Actualizado 29-04-2021)** 
 
 Se utiliza en fragment para mostrar un diálogo con la información correspondiente a los distintos niveles de dificultad, en la actividad de Filtros. **(Actualizado 28-04-2021)** 
