@@ -18,4 +18,4 @@ A continuación se muestran los mockups iniciales:
 <img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/16.Perfil.PNG" width="300">
 <img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/Tablet%201.png" width="600">
 <img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/Tablet%202.png" width="600">
-<img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/Tablet%203.png.PNG" width="600">
+<img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/Tablet%203.png" width="600">
