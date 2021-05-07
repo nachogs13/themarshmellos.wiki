@@ -20,6 +20,7 @@ A continuación se muestran los mockups iniciales:
 ***
 
 A continuación, mostramos la posible adaptación a la tablet. Consideramos que en el caso de nuestra app no tiene demasiada utilidad, ya que correr (y en modo competitivo) con este dispositivo no es demasiado viable.
+
 <img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/Tablet%201.png" width="600">
 <img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/Tablet%202.png" width="600">
 <img src="https://github.com/nachogs13/themarshmellos/blob/master/Mockups/Tablet%203.png" width="600">
