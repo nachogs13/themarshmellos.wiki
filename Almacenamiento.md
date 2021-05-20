@@ -1,0 +1,4 @@
+Se utiliza Firebase para el almacenamiento de usuarios y rutas.  
+Para las rutas, se necesitan ficheros kml con las coordenadas. Tanto el listado de ficheros como el de imágenes, es un listado dinámico ya que los usuarios podrán crear rutas y añadir fotos de las mismas, se ha decido almacenar ambas cosas en Firebase y se cachearán en el almacenamiento interno de la aplicación.  
+En cuanto a la imágenes de perfil del usuario, solo se tendrá almacenada la última que suba, el resto serán eliminadas.  
+Por último, se guardará en /res/raw (almacenamiento interno) un fichero estático .txt que contendrá el EULA de la aplicación.
