@@ -1,5 +1,10 @@
-Para nuestra aplicación, consideramos que no es necesario implementar corrutinas dado que para los casos de uso de la aplicación no es imprescindible realizar tareas en segundo plano.  
+Para nuestra aplicación, en un principio no hemos considerado necesario implementar corrutinas dado que para los casos de uso de la aplicación no es imprescindible realizar tareas en segundo plano.  
 
-Se planteó la posibilidad de implementar una corrutina para almacenar la información correspondiente a una ruta y que el usuario continúe navegando por la app. Pero, inicialmente, se descarta porque el proceso de almacenamiento no conlleva mucho tiempo. 
+Se planteó la posibilidad de implementar una corrutina para almacenar la información correspondiente a una ruta y que el usuario continúe navegando por la app. Pero, inicialmente, se descartó porque el proceso de almacenamiento no conlleva mucho tiempo, y posteriormente comprobamos que Firebase ya está implementado de tal forma que tenga en cuenta posibles problemas de red, con lo que el usuario puede continuar utilizando la aplicación mientras se siguen cargando archivos en el storage de Firebase. 
 
-También pensamos en que el hecho de guardar que a un usuario le gusta una ruta se hiciese en segundo plano, pero como solo hay que guardar la asociación entre la ruta y el usuario lleva un tiempo insignificante, por lo que tampoco vale la pena la implementación de la corrutina.
+También pensamos en que el hecho de guardar que a un usuario le gusta una ruta se hiciese en segundo plano, pero como solo hay que guardar la asociación entre la ruta y el usuario lleva un tiempo insignificante, por lo que tampoco vale la pena la implementación de la corrutina.**(Esta funcionalidad finalmente no se ha implemetando)**
+
+Una corrutina que finalmente si hemos implementado es en **SeguimientoActivity** a la hora de generar los archivos KML, ya que cuando hay que almacenar gran cantidad de puntos de geolocalización puede llevar su tiempo, por lo que se ha hecho ese proceso dentro de una corrutina, y así la activity en concreto puede continuar con el resto de su lógica.
+
+Por otra parte,en **RutaActivity**, **SeguimientoActivity** y **EstadisticasActivity** nos hemos basado en un código encontrado en la web para poder leer los archivos KML (y también) y este estaba implementado utilizando Async Task. Debido a falta de tiempo, quedó pendiente reemplazar la Async Task por una corrutina.
+El motivo del uso de este Async Task es poder leer archivos KML con una gran  cantidad de puntos de Geolocalización sin provocar problemas bloqueando el thread principal.
