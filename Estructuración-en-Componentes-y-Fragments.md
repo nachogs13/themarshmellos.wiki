@@ -11,14 +11,17 @@
 * **Seguimiento**: Esta activity sería la principal funcionalidad de la aplicación ya que nos muestra en un mapa el recorrido a seguir además de mostrar el tiempo empleado y la distancia recorrida. Se llama mediante el botón "Iniciar Ruta" de la activity Iniciar Ruta. Tiene la opción de finalizar el recorrido pulsando el botón "Finalizar Ruta", que abrirá un popup que dará la opción al usuario de guardar la ruta realizada e incluso añadir una foto. Al cerrar dicho popup, se nos trasladaría a la pantalla Estadísticas como resumen de nuestro recorrido.
 * **Mis amigos**: Listado de personas que el usuario tiene añadidas como "amigos", de los cuales entendemos que le interesan sus rutas o comparar sus resultados. 
 * **Mis rutas**: Listado de rutas similar al del inicio, pero esta vez solo incluirá las que han sido creadas por el usuario, tanto las que son exclusivas para él (privadas) como las públicas.
+
+## Broadcast Receivers
+Se usa un Broadcast Receiver **(en MyLocationManager.kt)** para poder recibir desde un Pendind Intent las actualizaciones de geolocalización. **(Actualizado 15-06-2021)**
+
 ## Services
-Un posible servicio serían las operaciones que se llevarían acabo durante la actividad de Seguimiento de Ruta, como puede ser la recolección de estadísticas o seguimiento mediante GPS.
+En **ForegroundLocationService.kt** se implementa un servicio para poder seguir recibiendo en segundo plano las actualizaciones de geolocalización a través del Broadcast Receiver que acabamos de comentar. Para esto el servicio muestra una notificación en la barra de estado. Este servicio es iniciado desde **SeguimientoActivity**, el cual le pasa el Pendind Intent necesario. **(Actualizado 15-06-2021)**
 
 ## Content Providers
 No, ya que en este aplicación no es necesario acceder a ningún tipo de información estructurada. 
 
-## Broadcast Receivers
-Un posible Broadcast Receiver sería el utilizado durante la actividad de Seguimiento de Ruta, en el que se recibiría el mensaje por parte del SO de que se ha perdido la señal de GPS, y notificárselo al usuario.
+
 
 ## Fragments
 En la pantallada de Inicio se había creado un fragment para los items de las rutas, y para la pantalla Mis rutas se había hecho lo mismo. Valorar si se podría reutilizar el mismo fragment para ambos casos. **(Actualizado 28-04-2021)** 
