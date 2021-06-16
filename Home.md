@@ -15,8 +15,9 @@ En nuestro grupo vamos a desarrollar la aplicación FasterWho. El equipo de desa
   * Estadísticas y recorrido hecho en live
   * Comunicación con backend para distintas funcionalidades
 * María Ocampo Quintáns (CXO)
-  * Pantalla de ruta concreta
-  * Creación de rutas
+  * Autenticación con Google y registro de usuarios
+  * Pantalla de ruta concreta 
+  * Edición perfil usuario
   * Listado y filtrado de rutas
 
 Descripción breve del proyecto: Este proyecto es en esencia una aplicación dedicada al running en la que podremos competir en rutas predefinidas o rutas que los propios usuarios podrán ir creando y en las que irán registrando sus marcas. Existirá un ranking global a modo de competición por alcanzar los rangos más altos para los usuarios de la app que conseguirán puntos en las rutas en base a sus estadísticas (tiempo, velocidad media...). También existirán rankings para cada ruta concreta y además estas rutas podrán ser creadas de forma privada. Durante los recorridos la aplicación indicará en un mapa la posición del usuario y lo irá guiando por el recorrido a la vez que mostrará distintas estadísticas en tiempo real.
