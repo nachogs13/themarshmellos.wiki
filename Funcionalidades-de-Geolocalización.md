@@ -2,6 +2,7 @@ Nuestra aplicación se basa fundamentalmente en el uso de geolocalización, pues
 * Localización: Para localizar la posición en la que se encuentra el usuario y poder guiarlo por una ruta (en caso de que el usuario haya seleccionado esa acción).
 * Seguimiento: Monitorizar en tiempo real (recepción de actualizaciones de geolocalización tanto en foreground como en background) la posición del usuario para obtener las estadísticas de la ruta que realizó y también poder guardar el recorrido hecho en caso de que lo desee. **(Actualizado 15-06-2021)**
 * Actividad del usuario: También puede ser interesante determinar la actividad del usuario. Para detectar, por ejemplo, si el usuario se ha parado y de esta forma tener la monitorización de la actividad. También podemos detectar si un usuario hace trampas al realizar una ruta haciendo uso de un coche o moto y, por lo tanto, que esa ruta no le cuente para la puntuación del ranking. Esta funcionalidad no se ha implementado por falta de tiempo. **(Actualizado 15-06-2021)**
+* Geofencing: Cuando el usuario va a realizar una ruta que ya existe, sería interesante detectar mediante geofencing cuando el usuario está en el punto inicial de la ruta (para indicar que comienza la ruta) y también detectar cuando ya ha llegado al punto final de la ruta, dando esta como temrinada. Esta funcionalidad no se ha llegado a implementar.
 
 El código utilizado para la geolocalización se encuentra en las siguientes clases:
 * MyLocationManager.kt
