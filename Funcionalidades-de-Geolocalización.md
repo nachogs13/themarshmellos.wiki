@@ -9,4 +9,5 @@ El código utilizado para la geolocalización se encuentra en las siguientes cla
 * LocationUpdatesBroadcastReceiver
 * LocationUpdateViewModel
 * SeguimientoActivity
+
 **NOTA:** En SeguimientoActivity, antes de iniciar la geolocalización se comprueban los permisos.En el desarrollo inicial,se comprobaba si los permisos concedidos eran del tipo BACKGROUND_LOCATION (código 56), pero en las últimas pruebas hemos detectado que en Android 9 la aplicación no reconocía los permisos a pesar de que sí estuviesen activados. Es por este motivo por lo finalmente se ha cambiado la comprobación de los permisos concedidos, buscando ahora por FINE_LOCATION (código 34). Este cambio en Android 10 funciona correctamente tanto para la localización en foreground como en background, pero en Android 9 es posible que siga dando algún error.
